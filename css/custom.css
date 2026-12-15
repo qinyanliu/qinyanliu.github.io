@@ -145,9 +145,11 @@ body {
 
 .post-md .experience-slds-photo img {
     display: block;
-    width: 90%;
+    width: 80%;
     height: auto;
     margin: 0 auto;
+    border-radius: 12px;
+    box-shadow: 0 .35em 1.1em rgba(0, 0, 0, .06);
 }
 
 .post-md .experience-ta-photo a {
