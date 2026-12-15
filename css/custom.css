@@ -143,6 +143,13 @@ body {
     max-width: 560px;
 }
 
+.post-md .experience-slds-photo img {
+    display: block;
+    width: 90%;
+    height: auto;
+    margin: 0 auto;
+}
+
 .post-md .experience-ta-photo a {
     display: block;
     box-shadow: none;
